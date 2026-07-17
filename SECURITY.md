@@ -8,7 +8,7 @@ Nie publikuj informacji o potencjalnych podatnościach w publicznych Issues ani 
 
 Jeżeli zauważysz problem dotyczący bezpieczeństwa działającej aplikacji AthleteApp, prześlij zgłoszenie prywatnie na adres:
 
-**athleteshop@outlook.com**
+**athletedieta@gmail.com**
 
 W zgłoszeniu podaj możliwie dokładny opis problemu, miejsce jego występowania i bezpieczne kroki pozwalające go odtworzyć. Nie próbuj uzyskiwać dostępu do cudzych kont, danych ani infrastruktury.
 
