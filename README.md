@@ -83,7 +83,62 @@ Repozytorium ma charakter wyłącznie prezentacyjny. **Nie zawiera kodu źródł
   <img src="screenshots/athleteapp-profil-trenera.jpg" alt="Profil trenera AthleteApp" width="320">
 </p>
 
-Kolejne zrzuty prezentujące komunikator, kalendarz, pomiary i panel administracyjny zostaną dodane w następnych aktualizacjach repozytorium.
+<details>
+<summary><strong>Dieta, produkty i potrawy — rozwiń galerię</strong></summary>
+<br>
+<p align="center">
+  <img src="screenshots/athleteapp-raport-diety.jpg" alt="Raport diety AthleteApp" width="260">
+  <img src="screenshots/athleteapp-wyszukiwarka-produktow.jpg" alt="Wyszukiwarka produktów AthleteApp" width="260">
+  <img src="screenshots/athleteapp-wlasne-produkty.jpg" alt="Własne produkty w AthleteApp" width="260">
+</p>
+<p align="center">
+  <img src="screenshots/athleteapp-ulubione-produkty.jpg" alt="Ulubione produkty w AthleteApp" width="260">
+  <img src="screenshots/athleteapp-prywatne-potrawy.jpg" alt="Prywatne potrawy w AthleteApp" width="260">
+</p>
+</details>
+
+<details>
+<summary><strong>Pomiary, rekordy i kalkulatory — rozwiń galerię</strong></summary>
+<br>
+<p align="center">
+  <img src="screenshots/athleteapp-pomiary-waga-wzrost.jpg" alt="Waga, wzrost i pomiary w AthleteApp" width="260">
+  <img src="screenshots/athleteapp-rekordy-wlasne.jpg" alt="Rekordy własne w AthleteApp" width="260">
+  <img src="screenshots/athleteapp-kalkulatory.jpg" alt="Kalkulatory AthleteApp" width="260">
+</p>
+<p align="center">
+  <img src="screenshots/athleteapp-kalkulator-bmr-tdee.jpg" alt="Kalkulator BMR i TDEE w AthleteApp" width="260">
+  <img src="screenshots/athleteapp-kalkulator-bmi.jpg" alt="Kalkulator BMI w AthleteApp" width="260">
+  <img src="screenshots/athleteapp-kalkulator-obwodow.jpg" alt="Kalkulator potencjalnych obwodów w AthleteApp" width="260">
+</p>
+<p align="center">
+  <img src="screenshots/athleteapp-kalkulator-1rm.jpg" alt="Kalkulator 1RM w AthleteApp" width="260">
+  <img src="screenshots/athleteapp-analiza-techniki-cwiczen.jpg" alt="Analiza techniki ćwiczeń w AthleteApp" width="260">
+</p>
+</details>
+
+<details>
+<summary><strong>Trener, komunikacja i wsparcie — rozwiń galerię</strong></summary>
+<br>
+<p align="center">
+  <img src="screenshots/athleteapp-kalendarz-trenera.jpg" alt="Kalendarz spotkań trenera w AthleteApp" width="260">
+  <img src="screenshots/athleteapp-komunikator.jpg" alt="Komunikator trener–podopieczny w AthleteApp" width="260">
+  <img src="screenshots/athleteapp-powiadomienia.jpg" alt="Powiadomienia AthleteApp" width="260">
+</p>
+<p align="center">
+  <img src="screenshots/athleteapp-asystent-ai.jpg" alt="Asystent AI AthleteApp" width="260">
+</p>
+</details>
+
+<details>
+<summary><strong>Nowości i dokumenty — rozwiń galerię</strong></summary>
+<br>
+<p align="center">
+  <img src="screenshots/athleteapp-nowosci.jpg" alt="Nowości w AthleteApp" width="260">
+  <img src="screenshots/athleteapp-regulamin-polityka-prywatnosci.jpg" alt="Regulamin i polityka prywatności AthleteApp" width="260">
+</p>
+</details>
+
+Galeria obejmuje obecnie 24 zrzuty przedstawiające najważniejsze obszary aplikacji mobilnej/PWA.
 
 ## Technologie
 
@@ -113,4 +168,3 @@ Projekt rozwija **Tomek** — [@tomek_ats](https://www.instagram.com/tomek_ats/)
 ## Prawa do projektu
 
 Kod źródłowy AthleteApp nie jest częścią tego repozytorium. Nazwa projektu, opisy, układ aplikacji, grafiki i zrzuty ekranu nie są udostępniane na licencji open source. Szczegóły znajdują się w pliku [RIGHTS.md](RIGHTS.md).
-
